@@ -17,6 +17,7 @@ A pre-specified, cross-sectional survey of the OHDSI community examining (1) how
 | **Population** | Active or recent OHDSI community members |
 | **Sample** | N = 107 complete responses (recruited June–November 2026) |
 | **Protocol deposition** | This GitHub repository (version-controlled). The study was not registered on an external pre-registration platform; hypotheses and analytic plan are therefore referred to as "pre-specified" rather than "pre-registered." |
+| **Data availability** |	Individual-level survey responses are not publicly released because combinations of region, institution type, and role could identify respondents in a small community. De-identified aggregate data and analysis code are available from the corresponding author upon reasonable request. |
 | **Ethics approval** | Severance Hospital IRB, Yonsei University Health System (IRB No. 4-2026-1729), with waiver of written informed consent |
 | **Contact** | Jiwon Um (jiwonum126@yuhs.ac), Yonsei University College of Medicine |
 
@@ -33,11 +34,6 @@ A pre-specified, cross-sectional survey of the OHDSI community examining (1) how
 │   └── OHDSI_AI_Survey_Protocol_v1.3.docx     # Amendments 4–6 (current)
 ├── instrument/
 │   └── OHDSI_AI_Survey_Instrument_v1.0.docx   # Survey instrument (English)
-├── analysis/                                   # (adjust if structure differs)
-│   ├── code/                                   # Analysis scripts (Python)
-│   └── data/                                   # De-identified merged dataset
-├── figures/                                    # (optional; manuscript figures)
-├── CHANGELOG.md                                # Version history
 └── README.md
 ```
 
@@ -83,9 +79,6 @@ All changes are logged in [`CHANGELOG.md`](CHANGELOG.md). The version active at 
 
 > Um J, You SC. *OHDSI in the Era of Medical AI: A Global Community Survey (Study Protocol, v1.3).* 2026. https://github.com/dr-you-group/ohdsi-ai-survey
 
-**Primary paper** (in preparation):
-
-> Um J, …, Hripcsak G, You SC. *Attitudes toward data standardization in the foundation-model era: a survey of OHDSI collaborators.* JAMIA Brief Report (in preparation, 2026).
 
 ---
 
