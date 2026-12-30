@@ -57,7 +57,7 @@ All changes are logged in [`CHANGELOG.md`](CHANGELOG.md). The version active at 
 | Version | Date | Summary |
 |---|---|---|
 | v1.0 | 2026-05 | Initial public release: protocol, instrument, and analysis plan |
-| v1.1 | 2026-[MM-DD] | [brief summary — fill in from CHANGELOG] |
+| v1.1 | 2026-05-06 | Instrument trimming: removed ancillary measurement items (E-1 pursuit-direction Likert, F-2 limitations ranking, F-3 challenges Likert) that were not part of pre-specified hypotheses. Core items (Sections C and D) unchanged. Administrative notes consolidated into protocol. |
 | v1.2 | 2026-10-21 | Amendments 1–3: sample size closure; H3 downgraded to exploratory (unadjusted Kruskal–Wallis); H1 test specification clarified (reported against both 3.5 and 3.0) |
 | v1.3 | 2026-11-10 | Amendments 4–6: recruitment extension beyond June 2026 close (final N = 107, closed November 2026); IRB approval recorded (§5); Patrick Ryan and George Hripcsak added as co-investigators |
 
